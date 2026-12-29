@@ -1,0 +1,10 @@
+name: ara6011
+version: 0.1.0
+authors:
+  - allyxzs
+description: "City Fairs & Markets Planner — Schedule of street fairs by day and neighborhood (ARA 6011, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6011:
+    main: src/main.cr
